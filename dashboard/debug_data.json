@@ -1,30 +1,30 @@
 {
   "as_of": "2026-12-04",
-  "generated_at": "2026-12-04T18:34:09+08:00",
-  "dashboard_generated_at": "2026-12-04T18:34:03+08:00",
+  "generated_at": "2026-12-07T10:03:16+08:00",
+  "dashboard_generated_at": "2026-12-07T10:03:07+08:00",
   "source_status": {
     "label": "部分限流",
-    "api": 55,
-    "cache": 4337,
-    "fallback": 29,
+    "api": 18,
+    "cache": 4244,
+    "fallback": 4,
     "quota": 0,
     "error": 1,
-    "empty": 27,
+    "empty": 1,
     "official_snapshots": {
       "tpex_quotes": {
-        "date": "",
-        "valid": false,
-        "rows": 0,
+        "date": "2026-12-04",
+        "valid": true,
+        "rows": 13719,
         "source": "official"
       },
       "institutional": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
-        "rows": 1349,
+        "rows": 1343,
         "source": "official"
       },
       "margin": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
         "rows": 1315,
         "source": "official"
@@ -54,7 +54,7 @@
         "source": "official"
       },
       "tpex_margin": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
         "rows": 925,
         "source": "official"
@@ -70,62 +70,54 @@
       "universe": {
         "date": "2026-12-04",
         "valid": true,
-        "rows": 1091,
+        "rows": 1989,
         "source": "official"
       }
     }
   },
   "data_quality": {
-    "label": "medium",
-    "label_text": "中",
-    "score": 80,
+    "label": "high",
+    "label_text": "高",
+    "score": 100,
     "source_score": 100,
-    "coverage": 20.5,
-    "recovered_fetches": 151,
+    "coverage": 100.0,
+    "recovered_fetches": 126,
     "effective_error": 0,
     "effective_empty": 0,
     "warnings": [
-      "官方快照未通過日期/內容檢查 1 項",
-      "已由備援/補抓補回 151 次",
-      "股票資料覆蓋率 20.5%"
+      "已由備援/補抓補回 126 次"
     ],
     "event_summary": {
-      "fallback": 5,
-      "empty": 5
+      "error": 1,
+      "fallback": 2,
+      "empty": 2
     },
     "details": [
       {
+        "type": "error",
+        "dataset": "STOCK_DAY",
+        "data_id": "TAIEX",
+        "period": "2026-06",
+        "reason": "fetch_failed"
+      },
+      {
         "type": "fallback",
         "dataset": "stock_prices",
-        "data_id": "8299",
+        "data_id": "TAIEX",
         "period": "",
         "reason": "twse_month_missing"
       },
       {
         "type": "empty",
         "dataset": "STOCK_DAY",
-        "data_id": "6488",
+        "data_id": "6980",
         "period": "2026-06",
         "reason": ""
       },
       {
         "type": "fallback",
         "dataset": "stock_prices",
-        "data_id": "6488",
-        "period": "",
-        "reason": "twse_month_missing"
-      },
-      {
-        "type": "empty",
-        "dataset": "STOCK_DAY",
-        "data_id": "8358",
-        "period": "2026-06",
-        "reason": ""
-      },
-      {
-        "type": "fallback",
-        "dataset": "stock_prices",
-        "data_id": "8358",
+        "data_id": "6980",
         "period": "",
         "reason": "twse_month_missing"
       },
@@ -138,70 +130,63 @@
       }
     ],
     "recovery_status": {
-      "label": "retry_ready",
-      "retryable": 1,
+      "label": "clean",
+      "retryable": 0,
       "blocked": 0,
       "recovered": 5,
       "items": [
+        {
+          "dataset": "STOCK_DAY",
+          "data_id": "TAIEX",
+          "period": "2026-06",
+          "type": "error",
+          "next_step": "recovered_by_fallback"
+        },
+        {
+          "dataset": "stock_prices",
+          "data_id": "TAIEX",
+          "period": "",
+          "type": "fallback",
+          "next_step": "recovered_by_fallback"
+        },
+        {
+          "dataset": "STOCK_DAY",
+          "data_id": "6980",
+          "period": "2026-06",
+          "type": "empty",
+          "next_step": "recovered_by_fallback"
+        },
+        {
+          "dataset": "stock_prices",
+          "data_id": "6980",
+          "period": "",
+          "type": "fallback",
+          "next_step": "recovered_by_fallback"
+        },
         {
           "dataset": "TaiwanStockMarginPurchaseShortSale",
           "data_id": "6980",
           "period": "2026-06-01",
           "type": "empty",
-          "next_step": "retry_range"
-        },
-        {
-          "dataset": "stock_prices",
-          "data_id": "8299",
-          "period": "",
-          "type": "fallback",
-          "next_step": "recovered_by_fallback"
-        },
-        {
-          "dataset": "STOCK_DAY",
-          "data_id": "6488",
-          "period": "2026-06",
-          "type": "empty",
-          "next_step": "recovered_by_fallback"
-        },
-        {
-          "dataset": "stock_prices",
-          "data_id": "6488",
-          "period": "",
-          "type": "fallback",
-          "next_step": "recovered_by_fallback"
-        },
-        {
-          "dataset": "STOCK_DAY",
-          "data_id": "8358",
-          "period": "2026-06",
-          "type": "empty",
-          "next_step": "recovered_by_fallback"
-        },
-        {
-          "dataset": "stock_prices",
-          "data_id": "8358",
-          "period": "",
-          "type": "fallback",
           "next_step": "recovered_by_fallback"
         }
       ]
     },
     "official_snapshots": {
       "tpex_quotes": {
-        "date": "",
-        "valid": false,
-        "rows": 0,
+        "date": "2026-12-04",
+        "valid": true,
+        "rows": 13719,
         "source": "official"
       },
       "institutional": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
-        "rows": 1349,
+        "rows": 1343,
         "source": "official"
       },
       "margin": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
         "rows": 1315,
         "source": "official"
@@ -231,18 +216,18 @@
         "source": "official"
       },
       "tpex_margin": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
         "rows": 925,
         "source": "official"
       }
     },
-    "official_valid": 7,
-    "official_invalid": 1
+    "official_valid": 8,
+    "official_invalid": 0
   },
   "data_source_health": {
-    "label": "需檢查",
-    "blocking_count": 1,
+    "label": "可用但待補",
+    "blocking_count": 0,
     "historical_failed_count": 17,
     "failed_recovered_ratio": 0.1223,
     "pending_count": 70,
@@ -250,23 +235,23 @@
     "recovered_count": 122,
     "effective_error": 0,
     "effective_empty": 0,
-    "official_valid": 7,
-    "official_invalid": 1,
+    "official_valid": 8,
+    "official_invalid": 0,
     "official_snapshots": {
       "tpex_quotes": {
-        "date": "",
-        "valid": false,
-        "rows": 0,
+        "date": "2026-12-04",
+        "valid": true,
+        "rows": 13719,
         "source": "official"
       },
       "institutional": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
-        "rows": 1349,
+        "rows": 1343,
         "source": "official"
       },
       "margin": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
         "rows": 1315,
         "source": "official"
@@ -296,7 +281,7 @@
         "source": "official"
       },
       "tpex_margin": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "valid": true,
         "rows": 925,
         "source": "official"
@@ -427,18 +412,18 @@
     "note": "已補回成功與少量歷史補抓失敗不列為阻塞；只把官方快照無效、有效錯誤、或完全沒有補回的失敗列入需檢查。"
   },
   "bundle_coverage": {
-    "stocks": 127,
+    "stocks": 123,
     "datasets": {
       "prices": {
         "minimum": 20,
         "missing": [],
-        "count": 127,
+        "count": 123,
         "coverage_pct": 100.0
       },
       "institutional": {
         "minimum": 1,
         "missing": [],
-        "count": 127,
+        "count": 123,
         "coverage_pct": 100.0
       },
       "margin": {
@@ -446,19 +431,19 @@
         "missing": [
           "6980"
         ],
-        "count": 126,
+        "count": 122,
         "coverage_pct": 99.2
       },
       "revenue": {
         "minimum": 1,
         "missing": [],
-        "count": 127,
+        "count": 123,
         "coverage_pct": 100.0
       },
       "revenue_15m": {
         "minimum": 15,
         "missing": [],
-        "count": 127,
+        "count": 123,
         "coverage_pct": 100.0
       }
     },
@@ -468,27 +453,27 @@
     "enabled": true,
     "mode": "daily_layered",
     "target_total_listed": 1056,
-    "selected_count": 100,
-    "coverage_pct": 9.5,
+    "selected_count": 86,
+    "coverage_pct": 8.1,
     "core_count": 10,
-    "active_theme_count": 65,
+    "active_theme_count": 51,
     "theme_rotation_count": 0,
     "market_liquidity_count": 25,
-    "market_universe_available": 1091,
+    "market_universe_available": 1989,
     "daily_market_limit": 25,
     "weekly_market_limit": 60,
     "weekly_full_scan_weekday": 0,
     "active_themes": [
       "ai_server",
-      "defense_policy",
+      "silicon_photonics",
       "advanced_packaging",
-      "low_orbit_satellite",
-      "network_optical_communication"
+      "memory",
+      "optics_lens"
     ],
-    "pending_outcome_added": 27,
+    "pending_outcome_added": 37,
     "full_market_universe": 1056,
-    "stage1_scanned": 127,
-    "stage1_coverage_pct": 12.03
+    "stage1_scanned": 123,
+    "stage1_coverage_pct": 11.65
   },
   "retry": {
     "status_counts": {
@@ -735,13 +720,13 @@
         "label": "資料源",
         "status": "bad",
         "value": "部分限流",
-        "note": "API 55 | 快取 4337 | 限流 0"
+        "note": "API 18 | 快取 4244 | 限流 0"
       },
       {
         "key": "score",
         "label": "每日評分",
         "status": "ok",
-        "value": "127/127 檔",
+        "value": "123/123 檔",
         "note": "S+ 0 | S 0 | A 0"
       },
       {
@@ -756,7 +741,7 @@
         "label": "潛力雷達",
         "status": "ok",
         "value": "264 筆",
-        "note": "完成 157 | 5日勝率 31.2%"
+        "note": "完成 169 | 5日勝率 35.5%"
       },
       {
         "key": "ai",
@@ -781,14 +766,14 @@
       }
     ],
     "summary": {
-      "scanned": 127,
-      "valid": 127,
+      "scanned": 123,
+      "valid": 123,
       "watch_signals": 0,
       "watch_completed": 0,
       "potential_signals": 264,
-      "potential_completed": 157,
+      "potential_completed": 169,
       "data_coverage": {
-        "bundle_stocks": 127,
+        "bundle_stocks": 123,
         "all_critical_complete": false,
         "datasets": {
           "prices": {
@@ -815,10 +800,10 @@
       },
       "universe": {
         "mode": "daily_layered",
-        "selected_count": 100,
+        "selected_count": 86,
         "target_total_listed": 1056,
-        "coverage_pct": 9.5,
-        "market_universe_available": 1091
+        "coverage_pct": 8.1,
+        "market_universe_available": 1989
       }
     },
     "diagnosis": [
@@ -827,7 +812,7 @@
         "status": "bad",
         "label": "資料源",
         "reason": "資料源狀態或資料品質低於正常門檻。",
-        "evidence": "source=部分限流; quality=medium; api=55; cache=4337; quota=0; error=1",
+        "evidence": "source=部分限流; quality=high; api=18; cache=4244; quota=0; error=1",
         "next_action": "優先確認 TWSE/TPEX 官方資料、fallback 與快取是否成功補回。"
       },
       {
@@ -850,7 +835,7 @@
     "history": [
       {
         "run_date": "2026-12-04",
-        "generated_at": "2026-12-04T18:34:09+08:00",
+        "generated_at": "2026-12-07T10:03:16+08:00",
         "overall_status": "bad",
         "source_status": "bad",
         "score_status": "ok",
@@ -860,14 +845,14 @@
         "retry_status": "warn",
         "pages_status": "ok",
         "summary": {
-          "scanned": 127,
-          "valid": 127,
+          "scanned": 123,
+          "valid": 123,
           "watch_signals": 0,
           "watch_completed": 0,
           "potential_signals": 264,
-          "potential_completed": 157,
+          "potential_completed": 169,
           "data_coverage": {
-            "bundle_stocks": 127,
+            "bundle_stocks": 123,
             "all_critical_complete": false,
             "datasets": {
               "prices": {
@@ -894,10 +879,10 @@
           },
           "universe": {
             "mode": "daily_layered",
-            "selected_count": 100,
+            "selected_count": 86,
             "target_total_listed": 1056,
-            "coverage_pct": 9.5,
-            "market_universe_available": 1091
+            "coverage_pct": 8.1,
+            "market_universe_available": 1989
           }
         },
         "steps": [
@@ -906,13 +891,13 @@
             "label": "資料源",
             "status": "bad",
             "value": "部分限流",
-            "note": "API 55 | 快取 4337 | 限流 0"
+            "note": "API 18 | 快取 4244 | 限流 0"
           },
           {
             "key": "score",
             "label": "每日評分",
             "status": "ok",
-            "value": "127/127 檔",
+            "value": "123/123 檔",
             "note": "S+ 0 | S 0 | A 0"
           },
           {
@@ -927,7 +912,7 @@
             "label": "潛力雷達",
             "status": "ok",
             "value": "264 筆",
-            "note": "完成 157 | 5日勝率 31.2%"
+            "note": "完成 169 | 5日勝率 35.5%"
           },
           {
             "key": "ai",
@@ -2334,13 +2319,13 @@
     },
     "potential_radar": {
       "signals": 264,
-      "completed": 157,
-      "pending": 107,
-      "win_rate_5d": 31.210191082802545,
-      "avg_return_5d": -5.369150299925025,
-      "avg_return_10d": -13.182604183792954,
-      "big_winner_count": 23,
-      "false_positive_count": 106
+      "completed": 169,
+      "pending": 95,
+      "win_rate_5d": 35.50295857988166,
+      "avg_return_5d": -3.7033024709177633,
+      "avg_return_10d": -12.15832874337878,
+      "big_winner_count": 35,
+      "false_positive_count": 105
     }
   },
   "note": "Internal diagnostics only. It contains no secrets and is not linked from the dashboard UI."
