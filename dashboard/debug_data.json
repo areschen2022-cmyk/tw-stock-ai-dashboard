@@ -1,15 +1,15 @@
 {
   "as_of": "2026-12-04",
-  "generated_at": "2026-12-07T10:03:16+08:00",
-  "dashboard_generated_at": "2026-12-07T10:03:07+08:00",
+  "generated_at": "2026-12-07T10:15:45+08:00",
+  "dashboard_generated_at": "2026-12-07T10:15:35+08:00",
   "source_status": {
-    "label": "部分限流",
-    "api": 18,
-    "cache": 4244,
+    "label": "正常",
+    "api": 3,
+    "cache": 4329,
     "fallback": 4,
     "quota": 0,
-    "error": 1,
-    "empty": 1,
+    "error": 0,
+    "empty": 2,
     "official_snapshots": {
       "tpex_quotes": {
         "date": "2026-12-04",
@@ -88,17 +88,16 @@
       "已由備援/補抓補回 126 次"
     ],
     "event_summary": {
-      "error": 1,
-      "fallback": 2,
-      "empty": 2
+      "empty": 3,
+      "fallback": 2
     },
     "details": [
       {
-        "type": "error",
+        "type": "empty",
         "dataset": "STOCK_DAY",
         "data_id": "TAIEX",
         "period": "2026-06",
-        "reason": "fetch_failed"
+        "reason": ""
       },
       {
         "type": "fallback",
@@ -139,7 +138,7 @@
           "dataset": "STOCK_DAY",
           "data_id": "TAIEX",
           "period": "2026-06",
-          "type": "error",
+          "type": "empty",
           "next_step": "recovered_by_fallback"
         },
         {
@@ -412,18 +411,18 @@
     "note": "已補回成功與少量歷史補抓失敗不列為阻塞；只把官方快照無效、有效錯誤、或完全沒有補回的失敗列入需檢查。"
   },
   "bundle_coverage": {
-    "stocks": 123,
+    "stocks": 122,
     "datasets": {
       "prices": {
         "minimum": 20,
         "missing": [],
-        "count": 123,
+        "count": 122,
         "coverage_pct": 100.0
       },
       "institutional": {
         "minimum": 1,
         "missing": [],
-        "count": 123,
+        "count": 122,
         "coverage_pct": 100.0
       },
       "margin": {
@@ -431,19 +430,19 @@
         "missing": [
           "6980"
         ],
-        "count": 122,
+        "count": 121,
         "coverage_pct": 99.2
       },
       "revenue": {
         "minimum": 1,
         "missing": [],
-        "count": 123,
+        "count": 122,
         "coverage_pct": 100.0
       },
       "revenue_15m": {
         "minimum": 15,
         "missing": [],
-        "count": 123,
+        "count": 122,
         "coverage_pct": 100.0
       }
     },
@@ -466,14 +465,14 @@
     "active_themes": [
       "ai_server",
       "silicon_photonics",
-      "advanced_packaging",
       "memory",
-      "optics_lens"
+      "optics_lens",
+      "advanced_packaging"
     ],
-    "pending_outcome_added": 37,
+    "pending_outcome_added": 36,
     "full_market_universe": 1056,
-    "stage1_scanned": 123,
-    "stage1_coverage_pct": 11.65
+    "stage1_scanned": 122,
+    "stage1_coverage_pct": 11.55
   },
   "retry": {
     "status_counts": {
@@ -718,15 +717,15 @@
       {
         "key": "source",
         "label": "資料源",
-        "status": "bad",
-        "value": "部分限流",
-        "note": "API 18 | 快取 4244 | 限流 0"
+        "status": "warn",
+        "value": "正常",
+        "note": "API 3 | 快取 4329 | 限流 0"
       },
       {
         "key": "score",
         "label": "每日評分",
         "status": "ok",
-        "value": "123/123 檔",
+        "value": "122/122 檔",
         "note": "S+ 0 | S 0 | A 0"
       },
       {
@@ -766,14 +765,14 @@
       }
     ],
     "summary": {
-      "scanned": 123,
-      "valid": 123,
+      "scanned": 122,
+      "valid": 122,
       "watch_signals": 0,
       "watch_completed": 0,
       "potential_signals": 264,
       "potential_completed": 169,
       "data_coverage": {
-        "bundle_stocks": 123,
+        "bundle_stocks": 122,
         "all_critical_complete": false,
         "datasets": {
           "prices": {
@@ -809,10 +808,10 @@
     "diagnosis": [
       {
         "key": "source",
-        "status": "bad",
+        "status": "warn",
         "label": "資料源",
         "reason": "資料源狀態或資料品質低於正常門檻。",
-        "evidence": "source=部分限流; quality=high; api=18; cache=4244; quota=0; error=1",
+        "evidence": "source=正常; quality=high; api=3; cache=4329; quota=0; error=0",
         "next_action": "優先確認 TWSE/TPEX 官方資料、fallback 與快取是否成功補回。"
       },
       {
@@ -835,9 +834,9 @@
     "history": [
       {
         "run_date": "2026-12-04",
-        "generated_at": "2026-12-07T10:03:16+08:00",
-        "overall_status": "bad",
-        "source_status": "bad",
+        "generated_at": "2026-12-07T10:15:45+08:00",
+        "overall_status": "warn",
+        "source_status": "warn",
         "score_status": "ok",
         "watch_status": "warn",
         "potential_status": "ok",
@@ -845,14 +844,14 @@
         "retry_status": "warn",
         "pages_status": "ok",
         "summary": {
-          "scanned": 123,
-          "valid": 123,
+          "scanned": 122,
+          "valid": 122,
           "watch_signals": 0,
           "watch_completed": 0,
           "potential_signals": 264,
           "potential_completed": 169,
           "data_coverage": {
-            "bundle_stocks": 123,
+            "bundle_stocks": 122,
             "all_critical_complete": false,
             "datasets": {
               "prices": {
@@ -889,15 +888,15 @@
           {
             "key": "source",
             "label": "資料源",
-            "status": "bad",
-            "value": "部分限流",
-            "note": "API 18 | 快取 4244 | 限流 0"
+            "status": "warn",
+            "value": "正常",
+            "note": "API 3 | 快取 4329 | 限流 0"
           },
           {
             "key": "score",
             "label": "每日評分",
             "status": "ok",
-            "value": "123/123 檔",
+            "value": "122/122 檔",
             "note": "S+ 0 | S 0 | A 0"
           },
           {
