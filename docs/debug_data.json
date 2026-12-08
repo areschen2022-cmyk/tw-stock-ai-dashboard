@@ -1,13 +1,13 @@
 {
   "as_of": "2026-12-08",
-  "generated_at": "2026-12-08T14:56:25+08:00",
-  "dashboard_generated_at": "2026-12-08T14:56:13+08:00",
+  "generated_at": "2026-12-08T15:01:27+08:00",
+  "dashboard_generated_at": "2026-12-08T15:01:20+08:00",
   "source_status": {
-    "label": "正常",
-    "api": 50,
-    "cache": 4201,
-    "fallback": 10,
-    "quota": 0,
+    "label": "部分限流",
+    "api": 3,
+    "cache": 4418,
+    "fallback": 4,
+    "quota": 1,
     "error": 0,
     "empty": 2,
     "official_snapshots": {
@@ -78,110 +78,98 @@
   "data_quality": {
     "label": "medium",
     "label_text": "中",
-    "score": 75,
-    "source_score": 100,
+    "score": 73,
+    "source_score": 97,
     "coverage": 0.0,
-    "recovered_fetches": 132,
+    "recovered_fetches": 126,
     "effective_error": 0,
     "effective_empty": 0,
     "warnings": [
-      "已由備援/補抓補回 132 次",
+      "資料源限流 1 次",
+      "已由備援/補抓補回 126 次",
       "股票資料覆蓋率 0.0%"
     ],
     "event_summary": {
-      "fallback": 8,
-      "empty": 2
+      "empty": 2,
+      "fallback": 2,
+      "quota": 1
     },
     "details": [
       {
-        "type": "fallback",
-        "dataset": "institutional",
-        "data_id": "7765",
-        "period": "",
-        "reason": "cold_history_short"
+        "type": "empty",
+        "dataset": "STOCK_DAY",
+        "data_id": "TAIEX",
+        "period": "2026-06",
+        "reason": ""
       },
       {
         "type": "fallback",
-        "dataset": "margin",
-        "data_id": "2471",
+        "dataset": "stock_prices",
+        "data_id": "TAIEX",
         "period": "",
-        "reason": "cold_history_short"
-      },
-      {
-        "type": "fallback",
-        "dataset": "margin",
-        "data_id": "7765",
-        "period": "",
-        "reason": "cold_history_short"
-      },
-      {
-        "type": "fallback",
-        "dataset": "revenue",
-        "data_id": "7765",
-        "period": "",
-        "reason": "cold_history_short"
-      },
-      {
-        "type": "fallback",
-        "dataset": "revenue",
-        "data_id": "2471",
-        "period": "",
-        "reason": "cold_history_short"
+        "reason": "twse_month_missing"
       },
       {
         "type": "empty",
+        "dataset": "STOCK_DAY",
+        "data_id": "6980",
+        "period": "2026-06",
+        "reason": ""
+      },
+      {
+        "type": "fallback",
+        "dataset": "stock_prices",
+        "data_id": "6980",
+        "period": "",
+        "reason": "twse_month_missing"
+      },
+      {
+        "type": "quota",
         "dataset": "TaiwanStockMarginPurchaseShortSale",
         "data_id": "6980",
         "period": "2026-06-01",
-        "reason": ""
+        "reason": 402
       }
     ],
     "recovery_status": {
-      "label": "retry_ready",
-      "retryable": 1,
+      "label": "clean",
+      "retryable": 0,
       "blocked": 0,
       "recovered": 5,
       "items": [
         {
+          "dataset": "STOCK_DAY",
+          "data_id": "TAIEX",
+          "period": "2026-06",
+          "type": "empty",
+          "next_step": "recovered_by_fallback"
+        },
+        {
+          "dataset": "stock_prices",
+          "data_id": "TAIEX",
+          "period": "",
+          "type": "fallback",
+          "next_step": "recovered_by_fallback"
+        },
+        {
+          "dataset": "STOCK_DAY",
+          "data_id": "6980",
+          "period": "2026-06",
+          "type": "empty",
+          "next_step": "recovered_by_fallback"
+        },
+        {
+          "dataset": "stock_prices",
+          "data_id": "6980",
+          "period": "",
+          "type": "fallback",
+          "next_step": "recovered_by_fallback"
+        },
+        {
           "dataset": "TaiwanStockMarginPurchaseShortSale",
           "data_id": "6980",
           "period": "2026-06-01",
-          "type": "empty",
-          "next_step": "retry_range"
-        },
-        {
-          "dataset": "institutional",
-          "data_id": "7765",
-          "period": "",
-          "type": "fallback",
-          "next_step": "recovered_by_fallback"
-        },
-        {
-          "dataset": "margin",
-          "data_id": "2471",
-          "period": "",
-          "type": "fallback",
-          "next_step": "recovered_by_fallback"
-        },
-        {
-          "dataset": "margin",
-          "data_id": "7765",
-          "period": "",
-          "type": "fallback",
-          "next_step": "recovered_by_fallback"
-        },
-        {
-          "dataset": "revenue",
-          "data_id": "7765",
-          "period": "",
-          "type": "fallback",
-          "next_step": "recovered_by_fallback"
-        },
-        {
-          "dataset": "revenue",
-          "data_id": "2471",
-          "period": "",
-          "type": "fallback",
+          "type": "quota",
           "next_step": "recovered_by_fallback"
         }
       ]
@@ -733,8 +721,8 @@
         "key": "source",
         "label": "資料源",
         "status": "warn",
-        "value": "正常",
-        "note": "API 50 | 快取 4201 | 限流 0"
+        "value": "部分限流",
+        "note": "API 3 | 快取 4418 | 限流 1"
       },
       {
         "key": "score",
@@ -826,7 +814,7 @@
         "status": "warn",
         "label": "資料源",
         "reason": "資料源狀態或資料品質低於正常門檻。",
-        "evidence": "source=正常; quality=medium; api=50; cache=4201; quota=0; error=0",
+        "evidence": "source=部分限流; quality=medium; api=3; cache=4418; quota=1; error=0",
         "next_action": "優先確認 TWSE/TPEX 官方資料、fallback 與快取是否成功補回。"
       },
       {
@@ -849,7 +837,7 @@
     "history": [
       {
         "run_date": "2026-12-08",
-        "generated_at": "2026-12-08T14:56:24+08:00",
+        "generated_at": "2026-12-08T15:01:27+08:00",
         "overall_status": "warn",
         "source_status": "warn",
         "score_status": "ok",
@@ -904,8 +892,8 @@
             "key": "source",
             "label": "資料源",
             "status": "warn",
-            "value": "正常",
-            "note": "API 50 | 快取 4201 | 限流 0"
+            "value": "部分限流",
+            "note": "API 3 | 快取 4418 | 限流 1"
           },
           {
             "key": "score",
