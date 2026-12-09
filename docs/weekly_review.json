@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-08",
-  "generated_at": "2026-12-08T15:01:27+08:00",
+  "generated_at": "2026-12-09T13:02:36+08:00",
   "status": "ok",
   "risk_level": "high_review",
   "summary": {
@@ -8,20 +8,20 @@
     "daily_completed": 0,
     "daily_win_rate_5d": null,
     "daily_avg_return_5d": null,
-    "potential_signals": 238,
-    "potential_completed": 133,
-    "potential_win_rate_5d": 31.57894736842105,
-    "potential_avg_return_5d": -5.349316503088916,
+    "potential_signals": 240,
+    "potential_completed": 146,
+    "potential_win_rate_5d": 31.506849315068493,
+    "potential_avg_return_5d": -5.303228499239375,
     "backtest_risk_level": "sample_too_small",
     "backtest_completed": 0
   },
   "best": {
     "potential_stage": {
       "label": "低位醞釀",
-      "signals": 238,
-      "completed": 133,
-      "win_rate_5d": 31.57894736842105,
-      "avg_return_5d": -5.349316503088916,
+      "signals": 240,
+      "completed": 146,
+      "win_rate_5d": 31.506849315068493,
+      "avg_return_5d": -5.303228499239375,
       "stop_hit_rate": null
     },
     "potential_factor": {
@@ -35,51 +35,51 @@
     "weekly_themes": [
       {
         "theme": "AI伺服器",
-        "week_score": 356,
+        "week_score": 372,
         "trend": "-",
-        "today": 31
+        "today": 47
       },
       {
         "theme": "低軌衛星/SpaceX",
-        "week_score": 258,
+        "week_score": 253,
+        "trend": "-",
+        "today": 28
+      },
+      {
+        "theme": "矽光子/CPO",
+        "week_score": 245,
+        "trend": "-",
+        "today": 35
+      },
+      {
+        "theme": "記憶體/HBM",
+        "week_score": 217,
         "trend": "升溫↑",
         "today": 33
       },
       {
-        "theme": "矽光子/CPO",
-        "week_score": 234,
-        "trend": "-",
-        "today": 24
-      },
-      {
-        "theme": "記憶體/HBM",
-        "week_score": 209,
-        "trend": "-",
-        "today": 25
-      },
-      {
         "theme": "網通光通訊",
-        "week_score": 205,
-        "trend": "-",
-        "today": 24
+        "week_score": 210,
+        "trend": "升溫↑",
+        "today": 29
       }
     ]
   },
   "weak": {
     "potential_stage": {
       "label": "低位醞釀",
-      "signals": 238,
-      "completed": 133,
-      "win_rate_5d": 31.57894736842105,
-      "avg_return_5d": -5.349316503088916,
+      "signals": 240,
+      "completed": 146,
+      "win_rate_5d": 31.506849315068493,
+      "avg_return_5d": -5.303228499239375,
       "stop_hit_rate": null
     },
     "potential_factor": {
       "label": "相對強度轉強",
-      "signals": 122,
-      "completed": 56,
-      "win_rate_5d": 23.214285714285715,
-      "avg_return_5d": -11.895582861170583,
+      "signals": 131,
+      "completed": 64,
+      "win_rate_5d": 26.5625,
+      "avg_return_5d": -10.668169599027896,
       "stop_hit_rate": null
     },
     "backtest_segments": [],
@@ -97,8 +97,8 @@
     "sample_state": {
       "daily_completed": 0,
       "daily_win_rate_5d": null,
-      "potential_completed": 133,
-      "potential_win_rate_5d": 31.57894736842105
+      "potential_completed": 146,
+      "potential_win_rate_5d": 31.506849315068493
     },
     "issues": [
       {
@@ -112,7 +112,7 @@
         "code": "potential_radar_win_rate_below_50",
         "severity": "medium",
         "finding": "潛力雷達已完成樣本勝率低於 50%，代表提前觀察條件需要再校準。",
-        "evidence": "completed=133, win_rate_5d=31.6%",
+        "evidence": "completed=146, win_rate_5d=31.5%",
         "recommendation": "把潛力雷達拆成分群回測，弱分群降權，強分群保留到正式選股前置名單。"
       },
       {
@@ -137,7 +137,7 @@
     {
       "type": "deweight",
       "target": "潛力雷達：低位醞釀",
-      "reason": "已完成 133 筆，5日平均 -5.3%，下週先降權。"
+      "reason": "已完成 146 筆，5日平均 -5.3%，下週先降權。"
     },
     {
       "type": "carry_forward",
