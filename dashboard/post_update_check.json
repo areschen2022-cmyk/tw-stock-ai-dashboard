@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:13:59+08:00",
+  "generated_at": "2026-12-11T18:36:23+08:00",
   "status": "warn",
   "counts": {
     "critical": 0,
@@ -7,24 +7,44 @@
     "info": 3
   },
   "context": {
-    "as_of": "2026-12-10",
-    "weekly_as_of": "2026-12-10",
-    "performance_as_of": "2026-12-10",
-    "potential_as_of": "2026-12-10",
-    "rows": 114,
-    "valid": 114,
+    "as_of": "2026-12-11",
+    "weekly_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-11",
+    "potential_as_of": "2026-12-11",
+    "rows": 121,
+    "valid": 121,
     "chase": 0,
     "pullback": 0,
     "data_updates": [
       {
+        "update_date": "2026-12-11",
+        "dataset": "institutional_flow",
+        "status": "ok",
+        "row_count": 121,
+        "source_date": "2026-12-11",
+        "message": "121 stocks scanned for institutional flow",
+        "run_id": "48764283576",
+        "created_at": "2026-12-11 10:35:53"
+      },
+      {
+        "update_date": "2026-12-11",
+        "dataset": "tdcc_retail_holders",
+        "status": "failed",
+        "row_count": 0,
+        "source_date": "",
+        "message": "TDCC fetch failed after 3 attempts: HTTPSConnectionPool(host='smart.tdcc.com.tw', port=443): Max retries exceeded with url: /opendata/getOD.ashx?id=1-5 (Caused by NewConnectionError(\"HTTPSConnection(host='smart.tdcc.com.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+        "run_id": "48764283576",
+        "created_at": "2026-12-11 10:34:53"
+      },
+      {
         "update_date": "2026-12-10",
         "dataset": "institutional_flow",
         "status": "ok",
-        "row_count": 114,
+        "row_count": 111,
         "source_date": "2026-12-10",
-        "message": "114 stocks scanned for institutional flow",
-        "run_id": "48511648964",
-        "created_at": "2026-12-10 09:13:29"
+        "message": "111 stocks scanned for institutional flow",
+        "run_id": "48534384029",
+        "created_at": "2026-12-10 11:21:38"
       },
       {
         "update_date": "2026-12-10",
@@ -95,31 +115,11 @@
         "message": "122 stocks scanned for institutional flow",
         "run_id": "47748592067",
         "created_at": "2026-12-07 04:21:34"
-      },
-      {
-        "update_date": "2026-12-04",
-        "dataset": "tdcc_retail_holders",
-        "status": "failed",
-        "row_count": 0,
-        "source_date": "",
-        "message": "TDCC fetch failed after 3 attempts: HTTPSConnectionPool(host='smart.tdcc.com.tw', port=443): Max retries exceeded with url: /opendata/getOD.ashx?id=1-5 (Caused by NewConnectionError(\"HTTPSConnection(host='smart.tdcc.com.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-        "run_id": "47316360798",
-        "created_at": "2026-12-04 10:33:33"
-      },
-      {
-        "update_date": "2026-12-03",
-        "dataset": "institutional_flow",
-        "status": "ok",
-        "row_count": 120,
-        "source_date": "2026-12-03",
-        "message": "120 stocks scanned for institutional flow",
-        "run_id": "47214383670",
-        "created_at": "2026-12-03 22:11:48"
       }
     ]
   },
   "database": {
-    "daily_scores": 114,
+    "daily_scores": 121,
     "traceability_runs": 1,
     "institutional_update_rows": 1,
     "recent_tdcc_update_rows": 0
