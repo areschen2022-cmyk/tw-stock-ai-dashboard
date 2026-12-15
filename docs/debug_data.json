@@ -1,11 +1,11 @@
 {
   "as_of": "2026-12-15",
-  "generated_at": "2026-12-15T23:07:01+08:00",
-  "dashboard_generated_at": "2026-12-15T23:06:52+08:00",
+  "generated_at": "2026-12-15T23:17:18+08:00",
+  "dashboard_generated_at": "2026-12-15T23:17:14+08:00",
   "source_status": {
     "label": "部分限流",
-    "api": 58,
-    "cache": 4233,
+    "api": 3,
+    "cache": 4387,
     "fallback": 32,
     "quota": 0,
     "error": 1,
@@ -97,21 +97,21 @@
       {
         "type": "fallback",
         "dataset": "stock_prices",
-        "data_id": "8299",
+        "data_id": "8289",
         "period": "",
         "reason": "twse_month_missing"
       },
       {
         "type": "empty",
         "dataset": "STOCK_DAY",
-        "data_id": "8289",
+        "data_id": "8299",
         "period": "2026-06",
         "reason": ""
       },
       {
         "type": "fallback",
         "dataset": "stock_prices",
-        "data_id": "8289",
+        "data_id": "8299",
         "period": "",
         "reason": "twse_month_missing"
       },
@@ -152,21 +152,21 @@
         },
         {
           "dataset": "stock_prices",
-          "data_id": "8299",
+          "data_id": "8289",
           "period": "",
           "type": "fallback",
           "next_step": "recovered_by_fallback"
         },
         {
           "dataset": "STOCK_DAY",
-          "data_id": "8289",
+          "data_id": "8299",
           "period": "2026-06",
           "type": "empty",
           "next_step": "recovered_by_fallback"
         },
         {
           "dataset": "stock_prices",
-          "data_id": "8289",
+          "data_id": "8299",
           "period": "",
           "type": "fallback",
           "next_step": "recovered_by_fallback"
@@ -245,7 +245,7 @@
     "blocking_count": 1,
     "historical_failed_count": 17,
     "failed_recovered_ratio": 0.1223,
-    "pending_count": 71,
+    "pending_count": 72,
     "failed_count": 17,
     "recovered_count": 122,
     "effective_error": 0,
@@ -307,9 +307,9 @@
         "status": "pending",
         "dataset": "STOCK_DAY",
         "reason": "",
-        "count": 25,
+        "count": 26,
         "last_attempt_at": null,
-        "first_seen_at": "2026-12-14T17:10:35+08:00",
+        "first_seen_at": "2026-12-15T23:17:14+08:00",
         "suggestion": "保留在重試佇列，等待下次排程補抓。"
       },
       {
@@ -493,10 +493,10 @@
   "retry": {
     "status_counts": {
       "failed": 17,
-      "pending": 71,
+      "pending": 72,
       "recovered": 122
     },
-    "pending": 71,
+    "pending": 72,
     "failed": 17,
     "recovered": 122,
     "diagnosis": [
@@ -504,9 +504,9 @@
         "status": "pending",
         "dataset": "STOCK_DAY",
         "reason": "",
-        "count": 25,
+        "count": 26,
         "last_attempt_at": null,
-        "first_seen_at": "2026-12-14T17:10:35+08:00",
+        "first_seen_at": "2026-12-15T23:17:14+08:00",
         "suggestion": "保留在重試佇列，等待下次排程補抓。"
       },
       {
@@ -624,6 +624,19 @@
     "recent_items": [
       {
         "dataset": "STOCK_DAY",
+        "stock_id": "8299",
+        "period": "2026-06",
+        "reason": "",
+        "status": "pending",
+        "attempts": 0,
+        "first_seen_at": "2026-12-15T23:17:14+08:00",
+        "last_attempt_at": null,
+        "last_error": "",
+        "recovered_at": null,
+        "suggestion": "保留在重試佇列，等待下次排程補抓。"
+      },
+      {
+        "dataset": "STOCK_DAY",
         "stock_id": "8289",
         "period": "2026-06",
         "reason": "",
@@ -712,19 +725,6 @@
         "last_error": "",
         "recovered_at": null,
         "suggestion": "保留在重試佇列，等待下次排程補抓。"
-      },
-      {
-        "dataset": "TaiwanStockMonthRevenue",
-        "stock_id": "7769",
-        "period": "2024-11-01",
-        "reason": "",
-        "status": "pending",
-        "attempts": 0,
-        "first_seen_at": "2026-11-10T11:08:21+08:00",
-        "last_attempt_at": null,
-        "last_error": "",
-        "recovered_at": null,
-        "suggestion": "保留在重試佇列，等待下次排程補抓。"
       }
     ]
   },
@@ -735,7 +735,7 @@
         "label": "資料源",
         "status": "bad",
         "value": "部分限流",
-        "note": "API 58 | 快取 4233 | 限流 0"
+        "note": "API 3 | 快取 4387 | 限流 0"
       },
       {
         "key": "score",
@@ -769,7 +769,7 @@
         "key": "retry",
         "label": "補抓佇列",
         "status": "warn",
-        "value": "待補 71",
+        "value": "待補 72",
         "note": "已補 122 | 失敗 17"
       },
       {
@@ -827,7 +827,7 @@
         "status": "bad",
         "label": "資料源",
         "reason": "資料源狀態或資料品質低於正常門檻。",
-        "evidence": "source=部分限流; quality=medium; api=58; cache=4233; quota=0; error=1",
+        "evidence": "source=部分限流; quality=medium; api=3; cache=4387; quota=0; error=1",
         "next_action": "優先確認 TWSE/TPEX 官方資料、fallback 與快取是否成功補回。"
       },
       {
@@ -843,14 +843,14 @@
         "status": "warn",
         "label": "補抓佇列",
         "reason": "補抓佇列仍有待補或失敗紀錄。",
-        "evidence": "pending=142; recovered=244; failed=34",
+        "evidence": "pending=144; recovered=244; failed=34",
         "next_action": "若資料品質仍為 high 可先觀察；連續多日 failed 才調整資料源或清理佇列。"
       }
     ],
     "history": [
       {
         "run_date": "2026-12-15",
-        "generated_at": "2026-12-15T23:07:01+08:00",
+        "generated_at": "2026-12-15T23:17:18+08:00",
         "overall_status": "bad",
         "source_status": "bad",
         "score_status": "ok",
@@ -906,7 +906,7 @@
             "label": "資料源",
             "status": "bad",
             "value": "部分限流",
-            "note": "API 58 | 快取 4233 | 限流 0"
+            "note": "API 3 | 快取 4387 | 限流 0"
           },
           {
             "key": "score",
@@ -940,7 +940,7 @@
             "key": "retry",
             "label": "補抓佇列",
             "status": "warn",
-            "value": "待補 71",
+            "value": "待補 72",
             "note": "已補 122 | 失敗 17"
           },
           {
