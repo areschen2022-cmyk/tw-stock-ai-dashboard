@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-15",
-  "generated_at": "2026-12-15T23:17:19+08:00",
+  "as_of": "2026-12-16",
+  "generated_at": "2026-12-16T17:29:00+08:00",
   "status": "ok",
   "risk_level": "high_review",
   "summary": {
@@ -8,25 +8,25 @@
     "daily_completed": 0,
     "daily_win_rate_5d": null,
     "daily_avg_return_5d": null,
-    "potential_signals": 237,
-    "potential_completed": 122,
-    "potential_win_rate_5d": 31.147540983606557,
-    "potential_avg_return_5d": -4.46570384708993,
+    "potential_signals": 249,
+    "potential_completed": 125,
+    "potential_win_rate_5d": 32.0,
+    "potential_avg_return_5d": -4.332498648667918,
     "backtest_risk_level": "sample_too_small",
     "backtest_completed": 0
   },
   "best": {
     "potential_stage": {
       "label": "低位醞釀",
-      "signals": 237,
-      "completed": 122,
-      "win_rate_5d": 31.147540983606557,
-      "avg_return_5d": -4.46570384708993,
+      "signals": 249,
+      "completed": 125,
+      "win_rate_5d": 32.0,
+      "avg_return_5d": -4.332498648667918,
       "stop_hit_rate": null
     },
     "potential_factor": {
       "label": "量能+K線+法人開始同步",
-      "signals": 15,
+      "signals": 17,
       "completed": 12,
       "win_rate_5d": 66.66666666666666,
       "avg_return_5d": 8.669132848410506,
@@ -35,51 +35,51 @@
     "weekly_themes": [
       {
         "theme": "AI伺服器",
-        "week_score": 319,
+        "week_score": 321,
         "trend": "-",
-        "today": 47
+        "today": 42
       },
       {
         "theme": "防禦與政策",
-        "week_score": 251,
-        "trend": "急升🔥",
-        "today": 60
+        "week_score": 302,
+        "trend": "升溫↑",
+        "today": 57
+      },
+      {
+        "theme": "AI國防/軍工",
+        "week_score": 244,
+        "trend": "-",
+        "today": 33
       },
       {
         "theme": "先進封裝/CoWoS",
-        "week_score": 223,
-        "trend": "升溫↑",
-        "today": 45
+        "week_score": 225,
+        "trend": "-",
+        "today": 29
       },
       {
         "theme": "AI電力/重電/電網",
-        "week_score": 215,
+        "week_score": 216,
         "trend": "升溫↑",
-        "today": 40
-      },
-      {
-        "theme": "矽光子/CPO",
-        "week_score": 210,
-        "trend": "持平→",
-        "today": 33
+        "today": 32
       }
     ]
   },
   "weak": {
     "potential_stage": {
       "label": "低位醞釀",
-      "signals": 237,
-      "completed": 122,
-      "win_rate_5d": 31.147540983606557,
-      "avg_return_5d": -4.46570384708993,
+      "signals": 249,
+      "completed": 125,
+      "win_rate_5d": 32.0,
+      "avg_return_5d": -4.332498648667918,
       "stop_hit_rate": null
     },
     "potential_factor": {
       "label": "相對強度轉強",
-      "signals": 123,
-      "completed": 55,
-      "win_rate_5d": 18.181818181818183,
-      "avg_return_5d": -10.940242516245824,
+      "signals": 131,
+      "completed": 58,
+      "win_rate_5d": 20.689655172413794,
+      "avg_return_5d": -10.31827241606963,
       "stop_hit_rate": null
     },
     "backtest_segments": [],
@@ -97,8 +97,8 @@
     "sample_state": {
       "daily_completed": 0,
       "daily_win_rate_5d": null,
-      "potential_completed": 122,
-      "potential_win_rate_5d": 31.147540983606557
+      "potential_completed": 125,
+      "potential_win_rate_5d": 32.0
     },
     "issues": [
       {
@@ -112,7 +112,7 @@
         "code": "potential_radar_win_rate_below_50",
         "severity": "medium",
         "finding": "潛力雷達已完成樣本勝率低於 50%，代表提前觀察條件需要再校準。",
-        "evidence": "completed=122, win_rate_5d=31.1%",
+        "evidence": "completed=125, win_rate_5d=32.0%",
         "recommendation": "把潛力雷達拆成分群回測，弱分群降權，強分群保留到正式選股前置名單。"
       },
       {
@@ -137,7 +137,7 @@
     {
       "type": "deweight",
       "target": "潛力雷達：低位醞釀",
-      "reason": "已完成 122 筆，5日平均 -4.5%，下週先降權。"
+      "reason": "已完成 125 筆，5日平均 -4.3%，下週先降權。"
     },
     {
       "type": "carry_forward",
