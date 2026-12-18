@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-17",
-  "generated_at": "2026-12-18T07:50:00+08:00",
+  "generated_at": "2026-12-18T08:12:15+08:00",
   "status": "ok",
   "risk_level": "high_review",
   "summary": {
@@ -9,9 +9,9 @@
     "daily_win_rate_5d": null,
     "daily_avg_return_5d": null,
     "potential_signals": 249,
-    "potential_completed": 125,
-    "potential_win_rate_5d": 35.199999999999996,
-    "potential_avg_return_5d": -2.8636621688787747,
+    "potential_completed": 148,
+    "potential_win_rate_5d": 36.486486486486484,
+    "potential_avg_return_5d": -2.2858465625453177,
     "backtest_risk_level": "sample_too_small",
     "backtest_completed": 0
   },
@@ -19,17 +19,17 @@
     "potential_stage": {
       "label": "低位醞釀",
       "signals": 249,
-      "completed": 125,
-      "win_rate_5d": 35.199999999999996,
-      "avg_return_5d": -2.8636621688787747,
+      "completed": 148,
+      "win_rate_5d": 36.486486486486484,
+      "avg_return_5d": -2.2858465625453177,
       "stop_hit_rate": null
     },
     "potential_factor": {
       "label": "量能+K線+法人開始同步",
-      "signals": 15,
-      "completed": 13,
-      "win_rate_5d": 61.53846153846154,
-      "avg_return_5d": 7.5371601963860835,
+      "signals": 17,
+      "completed": 14,
+      "win_rate_5d": 57.14285714285714,
+      "avg_return_5d": 6.315264611613463,
       "stop_hit_rate": null
     },
     "weekly_themes": [
@@ -41,15 +41,15 @@
       },
       {
         "theme": "防禦與政策",
-        "week_score": 281,
+        "week_score": 280,
         "trend": "降溫↓",
-        "today": 22
+        "today": 21
       },
       {
         "theme": "先進封裝/CoWoS",
-        "week_score": 252,
+        "week_score": 250,
         "trend": "升溫↑",
-        "today": 44
+        "today": 42
       },
       {
         "theme": "AI國防/軍工",
@@ -69,17 +69,17 @@
     "potential_stage": {
       "label": "低位醞釀",
       "signals": 249,
-      "completed": 125,
-      "win_rate_5d": 35.199999999999996,
-      "avg_return_5d": -2.8636621688787747,
+      "completed": 148,
+      "win_rate_5d": 36.486486486486484,
+      "avg_return_5d": -2.2858465625453177,
       "stop_hit_rate": null
     },
     "potential_factor": {
-      "label": "完整研究",
-      "signals": 51,
-      "completed": 32,
-      "win_rate_5d": 15.625,
-      "avg_return_5d": -8.223280083459837,
+      "label": "題材+K線+法人開始同步",
+      "signals": 26,
+      "completed": 17,
+      "win_rate_5d": 11.76470588235294,
+      "avg_return_5d": -7.736453398133951,
       "stop_hit_rate": null
     },
     "backtest_segments": [],
@@ -97,8 +97,8 @@
     "sample_state": {
       "daily_completed": 0,
       "daily_win_rate_5d": null,
-      "potential_completed": 125,
-      "potential_win_rate_5d": 35.199999999999996
+      "potential_completed": 148,
+      "potential_win_rate_5d": 36.486486486486484
     },
     "issues": [
       {
@@ -112,7 +112,7 @@
         "code": "potential_radar_win_rate_below_50",
         "severity": "medium",
         "finding": "潛力雷達已完成樣本勝率低於 50%，代表提前觀察條件需要再校準。",
-        "evidence": "completed=125, win_rate_5d=35.2%",
+        "evidence": "completed=148, win_rate_5d=36.5%",
         "recommendation": "把潛力雷達拆成分群回測，弱分群降權，強分群保留到正式選股前置名單。"
       },
       {
@@ -137,7 +137,7 @@
     {
       "type": "deweight",
       "target": "潛力雷達：低位醞釀",
-      "reason": "已完成 125 筆，5日平均 -2.9%，下週先降權。"
+      "reason": "已完成 148 筆，5日平均 -2.3%，下週先降權。"
     },
     {
       "type": "carry_forward",
